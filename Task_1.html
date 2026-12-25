@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASIC CALCULATIONS</title>
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+}
+
+.main, .div, .div2, .div3, .div4 {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 720px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.main {
+    border-top: 6px solid #ff9800;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 15px;
+    text-align: center;
+}
+
+.main h1 {
+    width: 100%;
+    font-size: 1.7rem;
+    color: #1e3c72;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 12px;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.main h2 {
+    font-size: 1.25rem;
+    color: #444;
+    background-color: #fff8ee;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid #ffe0b2;
+}
+
+.main span {
+    color: #ff9800;
+    font-weight: bold;
+    font-size: 1.4rem;
+    margin-left: 8px;
+}
+
+.div h1, .div2 h1, .div3 h1, .div4 h1 {
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+    letter-spacing: 0.8px;
+}
+
+.div h1  { color: #28a745; }
+.div2 h1 { color: #fd7e14; }
+.div3 h1 { color: #007bff; }
+.div4 h1 { color: #6f42c1; }
+
+h3 {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #333;
+    background-color: #f8f9fa;
+    padding: 11px 16px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #2a5298;
+}
+
+h3:last-child {
+    margin-bottom: 0;
+}
+
+h3 span {
+    background-color: #e2e8f0;
+    color: #1a202c;
+    font-weight: bold;
+    padding: 4px 14px;
+    border-radius: 6px;
+    min-width: 65px;
+    text-align: center;
+}
+
+.div h3  { border-left-color: #28a745; }
+.div2 h3 { border-left-color: #fd7e14; }
+.div3 h3 { border-left-color: #007bff; } 
+.div4 h3 { border-left-color: #6f42c1; } 
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <h1>
+            BASIC CALCULATIONS
+        </h1>
+    <h2>
+        Enter number 1 :<span id="num1"></span>
+    </h2>
+    <h2>
+        Enter number 2 :<span id="num2"></span>
+    </h2>
+    </div>
+
+    <div class="div">
+        <h1>
+            ARITHMETIC OPERATION
+        </h1>
+    <h3>
+        Addition is :<span id="add"></span>
+    </h3>
+    <h3>
+        Subtraction is :<span id="sub"></span>
+    </h3>
+    <h3>
+        Multiplication is :<span id="mul"></span>
+    </h3>
+    <h3>
+        Divion is :<span id="div"></span>
+    </h3>
+    <h3>
+        Modulas is :<span id="mod"></span>
+    </h3>
+    </div>
+
+    <div class="div2">
+        <h1>
+            ASSIGNMENT OPERATION
+        </h1>
+    <h3>
+        value is : <span id="h1"></span>
+    </h3>
+    <h3>
+        value is :<span id="h2"></span>
+     </h3>
+    <h3>
+        value is :<span id="h3"></span>
+     </h3>
+    <h3>
+        value is :<span id="h4"></span>
+     </h3>
+    <h3>
+        value is :<span id="h5"></span>
+     </h3>
+    </div>
+
+
+    <div class="div3">
+        <h1>
+           COMPARITION OPERATION
+        </h1>
+    <h3>
+        condition is :<span id="h6"></span> 
+    </h3>
+    <h3>
+        condition is : <span id="h7"></span>
+    </h3>
+    <h3>
+        condition is : <span id="h8"></span>
+    </h3>
+    <h3>
+        condition is : <span id="h9"></span>
+    </h3>
+    <h3>
+        condition is : <span id="h10"></span>
+    </h3>
+    <h3>
+        condition is : <span id="h11"></span>
+    </h3>
+    <h3>
+        condition is : <span id="h12"></span>
+    </h3>
+    <h3>
+        condition is : <span id="h13"></span>
+    </h3>
+    </div>
+
+    <div class="div4">
+        <h1>
+            LOGICAL OPERATION
+        </h1>
+    <h3>
+        and for condition is : <span id="h14"></span>
+    </h3>
+    <h3>
+        or for condition is :<span id="h15"></span>
+    </h3>
+    <h3>
+        not for condition is : <span id="h16"></span>
+    </h3>
+    </div>
+
+
+
+
+    <script>
+        var n1 =Number(prompt("Enter value of number 1 "));
+        var n2 =Number(prompt("Enter value of number 2 "));
+
+        document.getElementById("num1").innerHTML=n1;
+        console.log(n1);
+        document.getElementById("num2").innerHTML=n2;
+        console.log(n2);
+
+        console.log("ARITHMETIC OPERATION");
+        document.getElementById("add").innerHTML= n1+n2;
+        console.log(n1+n2);
+        document.getElementById("sub").innerHTML= n1-n2;
+        console.log(n1-n2);
+        document.getElementById("mul").innerHTML= n1*n2;
+        console.log(n1*n2);
+        document.getElementById("div").innerHTML= n1/n2;
+        console.log(n1/n2);
+        document.getElementById("mod").innerHTML= n1%n2;
+        console.log(n1%n2);
+
+
+        console.log("ASSIGNMENT OPERATION");
+        document.getElementById("h1").innerHTML= n1+=n2;
+        console.log(n1+=n2);
+        document.getElementById("h2").innerHTML= n1-=n2;
+        console.log(n1-=n2);
+        document.getElementById("h3").innerHTML= n1*=n2;
+        console.log(n1*=n2);
+        document.getElementById("h4").innerHTML= n1/=n2;
+        console.log(n1/=n2);
+        document.getElementById("h5").innerHTML= n1%=n2;
+        console.log(n1%=n2);
+
+
+        console.log("COMPARISION OPERATION");
+        document.getElementById("h6").innerHTML= n1 < n2;
+        console.log(n1<n2);
+        document.getElementById("h7").innerHTML= n1>n2;
+        console.log(n1>n2);
+        document.getElementById("h8").innerHTML= n1<=n2;
+        console.log(n1<=n2);
+        document.getElementById("h9").innerHTML= n1>=n2;
+        console.log(n1>=n2);
+        document.getElementById("h10").innerHTML= n1==n2;
+        console.log(n1==n2);
+        document.getElementById("h11").innerHTML= n1!=n2;
+        console.log(n1!=n2);
+        document.getElementById("h12").innerHTML= n1===n2;
+        console.log(n1===n2);
+        document.getElementById("h13").innerHTML= n1!==n2;
+        console.log(n1!==n2);
+
+        console.log("LOGICAL OPERATION");
+        document.getElementById("h14").innerHTML=n1>n2 && n1<=n2;
+        console.log(n1>n2 && n1<=n2);
+        document.getElementById("h15").innerHTML=n1>n2 || n1!=n2;
+        console.log(n1>n2 || n1!=n2);
+        document.getElementById("h16").innerHTML=!(n1=n2);
+        console.log(!(n1=n2));
+
+       
+    </script>
+</body>
+</html>
