@@ -2,7 +2,7 @@
 
 ## Objective :
 
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam animi ad earum dolorum voluptas nemo incidunt reprehenderit porro officiis maiores!
+In this assignment, tasks involving arithmetic operations, switch-case statements, if-else, and ladder if-else conditions have been performed.
 
 ### Use Languages :
 
@@ -14,6 +14,6 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam animi ad earum d
 
 1. Task1 :
 
-![Task1 Screenshot](screenshot1.png)
+![Task1 Screenshot](task1_1.png)
 
 
