@@ -14,6 +14,6 @@ In this assignment, tasks involving arithmetic operations, switch-case statement
 
 1. Task1 :
 
-![Task1 Screenshot](task1_1.png)
+![Task1 Screenshot](task1_1.jpg)
 
 
