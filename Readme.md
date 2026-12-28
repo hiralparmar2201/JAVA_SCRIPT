@@ -19,5 +19,13 @@ In this assignment, tasks involving arithmetic operations, switch-case statement
 ![comparition operation Screenshot](task1_3.png)
 ![Logical operation Screenshot](task1_4.png)
 
+2. Task2 :
+
+![Addition Screenshot](task2_1.png)
+![Subtraction Screenshot](task2_2.png)
+![Multiplication Screenshot](task2_3.png)
+![Division Screenshot](task2_4.png)
+![Modulas Screenshot](task2_5.png)
+
 
 
