@@ -1,0 +1,103 @@
+<!-- swaping -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swapingg</title>
+</head>
+<style>
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 380px;
+            text-align: left;
+        }
+
+        h1 {
+            font-size: 22px;
+            color: #333;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            margin-top: 10px;
+        }
+
+        h3 {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+            font-weight: 500;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border-left: 4px solid #764ba2;
+        }
+
+        span {
+            font-weight: bold;
+            color: #667eea;
+            margin-left: 8px;
+            font-size: 18px;
+        }
+        </style>
+<body>
+    <main class="main">
+        <h1>Before Swaping</h1>
+        <h3>
+            Enter number 1 :<span id="num1"></span><br/>
+            Enter number 2 :<span id="num2"></span><br/>
+        </h3>
+        <h1>Aftre Swaping</h1>
+        <h3>
+            Enter number 1 :<span id="num11"></span><br/>
+            Enter number 2 :<span id="num12"></span><br/>
+        </h3>
+
+    </main>
+
+    <script>
+        var n1=Number(prompt("enter number 1 :"));
+        var n2=Number(prompt("enter number 2 :"));
+
+        var temp;
+
+        temp=n1;
+        n1=n2;
+        n2=temp;
+
+        console.log("before swaping ");
+
+        console.log("N1 is :",n1);
+        document.getElementById("num1").innerHTML=n1;
+        console.log("N2 is :",n2);
+        document.getElementById("num2").innerHTML=n2;
+
+        console.log("aftre swaping ");
+
+        console.log("enter N1 :",n1);
+        document.getElementById("num11").innerHTML=n1;
+        console.log("enter N2 :",n2);
+        document.getElementById("num12").innerHTML=n2;
+
+    </script>
+</body>
+</html>

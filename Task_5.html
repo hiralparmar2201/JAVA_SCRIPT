@@ -1,0 +1,98 @@
+<!-- //bill -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill</title>
+        <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        main {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            width: 320px;
+            border-top: 6px solid #28a745;
+        }
+        .title {
+            text-align: center;
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 2px dashed #e0e0e0;
+            padding-bottom: 10px;
+        }
+        .bill-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 12px 0;
+            font-size: 18px;
+        }
+        #discount-val {
+            color: #28a745;
+            font-weight: bold;
+        }
+        .total-box {
+            background-color: #e8f5e9;
+            color: #1b5e20;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1 class="title">Payment Receipt</h1>
+        
+        <div class="bill-row">
+            Customer Name: <span id="name"></span>
+        </div>
+        
+        <div class="bill-row">
+            Bill Amount: <span>rs.<span id="bill"></span></span>
+        </div>
+        
+        <div class="bill-row">
+            Discount (<span id="disc-percent"></span>%): <span id="discount-val">rs.<span id="discount"></span>
+        </div>
+
+        <div class="total-box">
+            <div>Total Amount:</div>
+            <div>rs.<span id="total"></span></div>
+        </div>
+    </main>
+
+    <script>
+        var name = prompt("Enter Customer Name :");
+        var billAmount = Number(prompt("Enter Bill Amount :"));
+        var discountPercent = Number(prompt("Enter Discount Percentage (%) :"));
+
+        var discountAmount = (billAmount * discountPercent) / 100;
+        var totalAmount = billAmount - discountAmount;
+
+        document.getElementById("name").innerHTML = name;
+        document.getElementById("bill").innerHTML = billAmount;
+        document.getElementById("disc-percent").innerHTML = discountPercent;
+        document.getElementById("discount").innerHTML = discountAmount;
+        document.getElementById("total").innerHTML = totalAmount;
+
+        console.log("Name :",name);
+        console.log("Bill :",billAmount);
+        console.log("Discount :",discountAmount);
+        console.log("Total :",totalAmount);
+    </script>
+</body>
+</html>
