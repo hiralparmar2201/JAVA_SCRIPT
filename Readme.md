@@ -27,8 +27,19 @@ In this assignment, tasks involving arithmetic operations, switch-case statement
 ![Division Screenshot](task2_4.png)
 ![Modulas Screenshot](task2_5.png)
 
-3. Task2 :
+3. Task3 :
 
 ![Swaping numbers](task3_1.png)
+
+4. Task4 :
+![Grade screenshots](task4_1.png)
+
+5. Task5 :
+
+![Bill screenshots](task5_1.png)   
+  
+6. Task6 :
+
+![Employee Salary screenshots](task6_1.png)   
 
 
