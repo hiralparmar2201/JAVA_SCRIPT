@@ -33,10 +33,9 @@ In this assignment, tasks involving arithmetic operations, switch-case statement
 
 4. Task4 :
 
-5. 
 ![Grade screenshots](task4_1.png)
 
-6. Task5 :
+5. Task5 :
 
 ![Bill screenshots](task5_1.png)   
   
