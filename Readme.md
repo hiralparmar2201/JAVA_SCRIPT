@@ -29,7 +29,7 @@ In this assignment, tasks involving arithmetic operations, switch-case statement
 
 3. Task3 :
 
-![Swaping numbers](task3_1.png)
+![Swaping numbers](Task3_1.png)
 
 4. Task4 :
 
