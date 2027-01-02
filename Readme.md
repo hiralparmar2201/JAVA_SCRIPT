@@ -43,4 +43,7 @@ In this assignment, tasks involving arithmetic operations, switch-case statement
 
 ![Employee Salary screenshots](task6_1.png)   
 
+#EXPLANATION VIDEO.
+
+![Explanation](pr1)
 
